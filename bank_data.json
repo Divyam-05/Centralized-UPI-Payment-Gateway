@@ -1,0 +1,143 @@
+{
+    "SBIN0000001": {
+        "merchants": [
+            {
+                "name": "BookHive",
+                "ifsc_code": "SBIN0000001",
+                "password": "vault007",
+                "amount": 7756.0,
+                "timestamp": "1744779913",
+                "mid": "f4eec2914fa5368c"
+            }
+        ],
+        "users": [
+            {
+                "name": "Karan",
+                "ifsc_code": "SBIN0000001",
+                "password": "vault007",
+                "amount": 4412.0,
+                "timestamp": "1744779913",
+                "uid": "b465a748cbfc0d28",
+                "mobile_number": "9345678901",
+                "mmid": "94b8b8a33c5d33aa",
+                "pin": "1234"
+            }
+        ]
+    },
+    "SBIN0000002": {
+        "merchants": [],
+        "users": []
+    },
+    "SBIN0000003": {
+        "merchants": [],
+        "users": []
+    },
+    "ICIC0000001": {
+        "merchants": [
+            {
+                "name": "FlipZon",
+                "ifsc_code": "ICIC0000001",
+                "password": "key789",
+                "amount": 16633,
+                "timestamp": "1744779913",
+                "mid": "6387c79f2d05da14"
+            }
+        ],
+        "users": [
+            {
+                "name": "Sameer",
+                "ifsc_code": "ICIC0000001",
+                "password": "key789",
+                "amount": 3700.0,
+                "timestamp": "1744779913",
+                "uid": "599a2d4df85d34a1",
+                "mobile_number": "9001122233",
+                "mmid": "2f3717fccd862ff2",
+                "pin": "1234"
+            }
+        ]
+    },
+    "ICIC0000002": {
+        "merchants": [],
+        "users": []
+    },
+    "ICIC0000003": {
+        "merchants": [
+            {
+                "name": "Cafe24",
+                "ifsc_code": "ICIC0000003",
+                "password": "lock321",
+                "amount": 15176.0,
+                "timestamp": "1744779913",
+                "mid": "ec2e44c1a5131b32"
+            }
+        ],
+        "users": [
+            {
+                "name": "Neha",
+                "ifsc_code": "ICIC0000003",
+                "password": "lock321",
+                "amount": 6219.0,
+                "timestamp": "1744779913",
+                "uid": "aeea811691017feb",
+                "mobile_number": "9988776655",
+                "mmid": "771c422cc342b5fb",
+                "pin": "1234"
+            }
+        ]
+    },
+    "HDFC0000001": {
+        "merchants": [],
+        "users": []
+    },
+    "HDFC0000002": {
+        "merchants": [
+            {
+                "name": "QuickPay",
+                "ifsc_code": "HDFC0000002",
+                "password": "secure456",
+                "amount": 12509,
+                "timestamp": "1744779913",
+                "mid": "a94848e394e232d7"
+            }
+        ],
+        "users": [
+            {
+                "name": "Riya",
+                "ifsc_code": "HDFC0000002",
+                "password": "secure456",
+                "amount": 6012,
+                "timestamp": "1744779913",
+                "uid": "40586a418baf605f",
+                "mobile_number": "9123456789",
+                "mmid": "e81d0b534a1f25dd",
+                "pin": "1234"
+            }
+        ]
+    },
+    "HDFC0000003": {
+        "merchants": [
+            {
+                "name": "MangoMart",
+                "ifsc_code": "HDFC0000003",
+                "password": "pass123",
+                "amount": 7417.0,
+                "timestamp": "1744779913",
+                "mid": "adbcdaec06f0278a"
+            }
+        ],
+        "users": [
+            {
+                "name": "Amit",
+                "ifsc_code": "HDFC0000003",
+                "password": "pass123",
+                "amount": 4123,
+                "timestamp": "1744779913",
+                "uid": "e42dda5912b7426f",
+                "mobile_number": "9876543210",
+                "mmid": "8bf739794b738488",
+                "pin": "1234"
+            }
+        ]
+    }
+}
